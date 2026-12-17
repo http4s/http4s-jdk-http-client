@@ -40,7 +40,7 @@ val reactiveStreamsV = "1.0.4"
 val vaultV = "3.7.0"
 val caseInsensitiveV = "1.5.0"
 
-val munitV = "1.3.6"
+val munitV = "1.3.7"
 val munitCatsEffectV = "2.2.1"
 
 val emberServer = Seq(
